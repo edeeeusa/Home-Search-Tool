@@ -1,0 +1,13 @@
+# Never commit credentials or API keys
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac junk
+.DS_Store
+
+# Log files
+*.log
